@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-29T06:25:45Z",
+  "updated": "2026-12-29T21:12:29Z",
   "provenance": {
     "producer": "ci",
     "contract": "CI appends one frame object per scheduled run (or per merge window) and commits to main. Consumers read this file raw over same-origin https \u2014 no GitHub API, no tokens, no rate limits. Frames are append-only; the file IS the ledger.",
@@ -722,11 +722,11 @@
     },
     {
       "t": "2026-12-29",
-      "prs_merged_24h": 20,
-      "avg_lead_time_minutes": 35,
-      "commits_24h": 20,
+      "prs_merged_24h": 26,
+      "avg_lead_time_minutes": 28,
+      "commits_24h": 26,
       "active_agents": 0,
-      "open_prs": 1
+      "open_prs": 0
     }
   ]
 }
